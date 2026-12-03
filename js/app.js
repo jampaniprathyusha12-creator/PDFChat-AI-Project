@@ -501,7 +501,7 @@ async function askQuestion() {
         const authHeaders = await getAuthHeaders();
 
         // SEND QUESTION TO GEMINI BACKEND
-        const response = await fetch("/api/chat", {
+       const response = await fetch("https://pdfchat-ai-project.onrender.com/api/chat", {
 
             method: "POST",
 
@@ -1055,7 +1055,7 @@ if (generateSummary) {
     generateSummary.addEventListener("click", () => {
 
         runDocumentFeature(
-            "/api/summarize",
+            "https://pdfchat-ai-project.onrender.com/api/summarize",
             summarySelect,
             summaryOutput,
             generateSummary,
@@ -1076,7 +1076,7 @@ if (generateKeypoints) {
     generateKeypoints.addEventListener("click", () => {
 
         runDocumentFeature(
-            "/api/keypoints",
+            "https://pdfchat-ai-project.onrender.com/api/keypoints",
             keypointsSelect,
             keypointsOutput,
             generateKeypoints,
@@ -1097,7 +1097,7 @@ if (generateQuiz) {
     generateQuiz.addEventListener("click", () => {
 
         runDocumentFeature(
-            "/api/quiz",
+            "https://pdfchat-ai-project.onrender.com/api/quiz",
             quizSelect,
             quizOutput,
             generateQuiz,
